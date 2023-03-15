@@ -32,7 +32,7 @@ Column(Modifier.fillMaxWidth(), Arrangement.Center, Alignment.CenterHorizontally
     }
 </code></pre>
 <p> Visualización de  <code>OutlinedButton</code> :</p>
-![outlinebutton](https://user-images.githubusercontent.com/90219206/225451618-88ebb9f7-e559-4a18-8763-1317fac61987.JPG)
+https://user-images.githubusercontent.com/90219206/225451618-88ebb9f7-e559-4a18-8763-1317fac61987.JPG
 
 
 </body>
