@@ -1,0 +1,69 @@
+<html>
+<body>
+<h2>TextButton en Compose con Kotlin</h2>
+<p>El componente <code>TextButton</code> en Compose es similar a <code>Button</code>, pero con un estilo de botón de texto sin bordes. Es útil para integrarse sin problemas en una interfaz de usuario sin destacar demasiado.</p>
+<p>Aquí te mostramos un ejemplo de cómo usar <code>TextButton</code> en Compose en Kotlin:</p>
+<pre><code class="language-kotlin">
+TextButton(onClick = { /* Lógica de acción */ }) {
+    Text("Pulsa aquí")
+}
+</code></pre>
+<p>En este ejemplo, estamos creando un componente <code>TextButton</code> que muestra el texto "Pulsa aquí". Cuando el usuario pulsa el botón, se ejecuta la lógica de acción especificada dentro de las llaves {}. </p>
+<p>También puedes añadir otras propiedades a <code>TextButton</code> para personalizar su apariencia y comportamiento, como un color de texto, un estado de activación o un icono. </p>
+<p>En resumen, <code>TextButton</code> es un componente básico en Compose que permite integrarse sin problemas en una interfaz de usuario sin destacar demasiado. Puedes personalizar su apariencia y comportamiento para adaptarlo a las necesidades de tu aplicación.</p>
+</body>
+</html>
+
+<html>
+
+<body>
+	<h1>Continuando</h1>
+
+	<p>TextButton es un componente de Jetpack Compose que nos permite crear botones con texto en nuestra aplicación Android. Estos botones son altamente personalizables y se pueden adaptar fácilmente a cualquier diseño.</p>
+
+	
+
+	<h2>Ejemplo de TextButton en Jetpack Compose</h2>
+
+	<p>En el siguiente ejemplo, crearemos un TextButton que muestra un mensaje en un Snackbar cuando se hace clic en él:</p>
+
+	<pre><code>@Composable
+	fun MyButton() {
+	    val context = LocalContext.current
+	    val scaffoldState = rememberScaffoldState()
+
+	    TextButton(
+	        onClick = {
+	            scaffoldState.snackbarHostState.showSnackbar("¡Haz clic en el botón!")
+	        },
+	        modifier = Modifier
+	            .padding(16.dp)
+	            .fillMaxWidth()
+	    ) {
+	        Text(
+	            text = "Haz clic aquí",
+	            style = MaterialTheme.typography.button
+	        )
+	    }
+
+	    Scaffold(
+	        scaffoldState = scaffoldState
+	    ) {
+	        // Contenido de la pantalla
+	    }
+	}
+	</code></pre>
+
+	<p>En este ejemplo, utilizamos la función `TextButton` para crear el botón. El parámetro `onClick` se utiliza para especificar qué acción se debe realizar cuando se hace clic en el botón. En este caso, creamos un Snackbar en la pantalla y lo mostramos cuando se hace clic en el botón.</p>
+
+	<p>El parámetro `modifier` se utiliza para especificar cualquier modificación que queramos hacer al botón, como cambiar su tamaño o posición. En este ejemplo, utilizamos el modificador `padding` para agregar un espacio alrededor del botón y el modificador `fillMaxWidth` para hacer que el botón ocupe todo el ancho disponible.</p>
+
+	<p>Dentro del TextButton, utilizamos la función `Text` para crear el texto que se mostrará en el botón. Podemos cambiar el texto a lo que queramos. También especificamos el estilo del texto utilizando el tema de Material Design de Compose.</p>
+
+	<p>Además, en este ejemplo utilizamos el componente `Scaffold` de Compose para mostrar el Snackbar. Utilizamos la función `rememberScaffoldState` para crear un estado de Scaffold y mostramos el Snackbar utilizando el `snackbarHostState` del estado.</p>
+
+	<h2>Conclusiones</h2>
+
+	<p>Con `TextButton` en Jetpack Compose, podemos crear botones altamente personalizables y adaptarlos fácilmente a cualquier diseño. Además, gracias a la facilidad de uso de Compose, podemos crear estos botones en muy poco tiempo. Esperamos que este ejemplo te haya ayudado a comprender cómo utilizar `TextButton` en tu aplicación Android.</p>
+</body>
+</html>
